@@ -1,0 +1,12 @@
+---
+description: Default repository guidance prefers Python implementations
+alwaysApply: true
+---
+
+# Python Defaults
+
+- Treat Python 3 as the default implementation language for this repository unless the user explicitly asks for another language.
+- Prefer Python project conventions for new work, including package-style modules, a `tests/` directory, and virtual-environment-friendly commands.
+- When suggesting tooling, dependencies, or commands, prefer Python-native options such as `uv`, `pip`, `venv`, `pytest`, and `ruff` when they fit the task.
+- Keep examples, pseudocode, and generated snippets in Python unless existing files or the user's request require a different language.
+- Avoid introducing another language for new implementation work unless there is a clear repository constraint or an explicit user instruction.

@@ -1,0 +1,498 @@
+[
+  {
+    "id": "article-rank",
+    "category": "centrality",
+    "name_en": "Article Rank",
+    "name_zh": "文章排名",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/article-rank/",
+    "scenarios_zh": "引文/推荐类网络中衡量节点影响力的 PageRank 变体；边权重越大的邻居对得分贡献越大。适合论文引用、内容传播权重不均的场景。"
+  },
+  {
+    "id": "articulation-points",
+    "category": "centrality",
+    "name_en": "Articulation Points",
+    "name_zh": "割点",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/articulation-points/",
+    "scenarios_zh": "找出删除后会增加连通分量的关键节点；用于网络韧性、单点故障识别、关键基础设施保护。"
+  },
+  {
+    "id": "betweenness-centrality",
+    "category": "centrality",
+    "name_en": "Betweenness Centrality",
+    "name_zh": "介数中心性",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/betweenness-centrality/",
+    "scenarios_zh": "衡量节点在最短路径上的“桥梁”程度；适合路由/物流枢纽发现、信息中介识别、供应链瓶颈分析。"
+  },
+  {
+    "id": "bridges",
+    "category": "centrality",
+    "name_en": "Bridges",
+    "name_zh": "桥边",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/bridges/",
+    "scenarios_zh": "找出删除后会分裂图的关键边；用于通信骨干单链路风险、关键依赖关系审计。"
+  },
+  {
+    "id": "celf",
+    "category": "centrality",
+    "name_en": "CELF",
+    "name_zh": "CELF 影响力最大化",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/celf/",
+    "scenarios_zh": "在独立级联等传播模型下近似选择 k 个种子节点以最大化影响范围；适合营销投放、谣言干预点选取。"
+  },
+  {
+    "id": "closeness-centrality",
+    "category": "centrality",
+    "name_en": "Closeness Centrality",
+    "name_zh": "紧密中心性",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/closeness-centrality/",
+    "scenarios_zh": "节点到其余节点平均距离的倒数；适合设施选址（急救站、数据中心）、平均可达性评估。"
+  },
+  {
+    "id": "degree-centrality",
+    "category": "centrality",
+    "name_en": "Degree Centrality",
+    "name_zh": "度中心性",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/degree-centrality/",
+    "scenarios_zh": "按度数衡量直接连接规模；适合快速筛查超级节点、冷启动热门检测。"
+  },
+  {
+    "id": "eigenvector-centrality",
+    "category": "centrality",
+    "name_en": "Eigenvector Centrality",
+    "name_zh": "特征向量中心性",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/eigenvector-centrality/",
+    "scenarios_zh": "邻居重要性递归加权；适合“被重要节点指向”的声望模型（学术合作、社交精英圈）。"
+  },
+  {
+    "id": "page-rank",
+    "category": "centrality",
+    "name_en": "PageRank",
+    "name_zh": "PageRank",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/page-rank/",
+    "scenarios_zh": "经典链接分析，衡量随机游走下的稳态访问概率；适合网页排序、引用网络、推荐系统基础特征。"
+  },
+  {
+    "id": "harmonic-centrality",
+    "category": "centrality",
+    "name_en": "Harmonic Centrality",
+    "name_zh": "谐波中心性",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/harmonic-centrality/",
+    "scenarios_zh": "紧密中心性的变体，对不连通图更稳健（不可达距离按 0 处理）；适合城市服务覆盖、断连网络可达性。"
+  },
+  {
+    "id": "hits",
+    "category": "centrality",
+    "name_en": "HITS",
+    "name_zh": "HITS",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/hits/",
+    "scenarios_zh": "同时给出 Hub 与 Authority 分数；适合有向超链接网络的主题发现与双向重要性刻画。"
+  },
+  {
+    "id": "clique-counting",
+    "category": "community",
+    "name_en": "Clique Counting",
+    "name_zh": "团计数",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/clique-counting/",
+    "scenarios_zh": "统计节点参与的 k-团数量（≥3）；适合密集社交核、协同团伙、拓扑聚簇强度分析。"
+  },
+  {
+    "id": "conductance",
+    "category": "community",
+    "name_en": "Conductance metric",
+    "name_zh": "导纳度量",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/conductance/",
+    "scenarios_zh": "评估给定社区划分的边界稀疏程度；常与 Louvain/Leiden 联用作社区质量打分与对比。"
+  },
+  {
+    "id": "hdbscan",
+    "category": "community",
+    "name_en": "HDBSCAN",
+    "name_zh": "HDBSCAN",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/hdbscan/",
+    "scenarios_zh": "基于节点属性向量做密度聚类；适合属性+结构混合的客群/异常簇发现（需向量特征）。"
+  },
+  {
+    "id": "k-core",
+    "category": "community",
+    "name_en": "K-Core Decomposition",
+    "name_zh": "K 核分解",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/k-core/",
+    "scenarios_zh": "按最小度阈值层层剥离；适合发现坚韧子图、游戏公会核心、学术合作硬核圈。"
+  },
+  {
+    "id": "k1coloring",
+    "category": "community",
+    "name_en": "K-1 Coloring",
+    "name_zh": "K-1 着色",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/k1coloring/",
+    "scenarios_zh": "快速近似图着色用于并行调度、资源冲突拆分；适合任务分配、频谱/时隙规划近似解。"
+  },
+  {
+    "id": "kmeans",
+    "category": "community",
+    "name_en": "K-Means Clustering",
+    "name_zh": "K 均值聚类",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/kmeans/",
+    "scenarios_zh": "仅用节点属性向量聚类（忽略边）；适合属性驱动的市场分群、与图算法结果后处理组合。"
+  },
+  {
+    "id": "label-propagation",
+    "category": "community",
+    "name_en": "Label Propagation",
+    "name_zh": "标签传播",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/label-propagation/",
+    "scenarios_zh": "极快的社区发现，适合超大规模初筛、实时社区漂移监测、弱监督社区初始化。"
+  },
+  {
+    "id": "leiden",
+    "category": "community",
+    "name_en": "Leiden",
+    "name_zh": "Leiden",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/leiden/",
+    "scenarios_zh": "Louvain 改进，社区划分更稳定；适合高质量模块度优化、需要可重复社区边界的分析。"
+  },
+  {
+    "id": "local-clustering-coefficient",
+    "category": "community",
+    "name_en": "Local Clustering Coefficient",
+    "name_zh": "局部聚类系数",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/local-clustering-coefficient/",
+    "scenarios_zh": "衡量节点邻域三角闭合程度；适合好友圈紧密程度、欺诈环局部密度信号。"
+  },
+  {
+    "id": "louvain",
+    "category": "community",
+    "name_en": "Louvain",
+    "name_zh": "Louvain",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/louvain/",
+    "scenarios_zh": "经典模块度优化社区发现；适合通用网络社区划分、客户/设备分群基线方案。"
+  },
+  {
+    "id": "modularity",
+    "category": "community",
+    "name_en": "Modularity metric",
+    "name_zh": "模块度度量",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/modularity/",
+    "scenarios_zh": "对已标注社区计算模块度；用于比较不同社区算法或不同参数集的划分质量。"
+  },
+  {
+    "id": "modularity-optimization",
+    "category": "community",
+    "name_en": "Modularity Optimization",
+    "name_zh": "模块度优化",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/modularity-optimization/",
+    "scenarios_zh": "直接以模块度为目标做社区优化；适合需要显式优化目标而非启发式标签传播的场合。"
+  },
+  {
+    "id": "strongly-connected-components",
+    "category": "community",
+    "name_en": "Strongly Connected Components",
+    "name_zh": "强连通分量",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/strongly-connected-components/",
+    "scenarios_zh": "有向图中互相可达的最大子集；适合循环依赖检测、交易闭环、组织控制结构分析。"
+  },
+  {
+    "id": "triangle-count",
+    "category": "community",
+    "name_en": "Triangle Count",
+    "name_zh": "三角形计数",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/triangle-count/",
+    "scenarios_zh": "统计三角形数量（全局/节点）；适合社交黏度、共现强度、图稀疏/稠密对比。"
+  },
+  {
+    "id": "wcc",
+    "category": "community",
+    "name_en": "Weakly Connected Components",
+    "name_zh": "弱连通分量",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/wcc/",
+    "scenarios_zh": "忽略方向后的连通分量；适合账户团伙归并、孤立子图清理、数据导入完整性检查。"
+  },
+  {
+    "id": "approx-max-k-cut",
+    "category": "community",
+    "name_en": "Approximate Maximum k-cut",
+    "name_zh": "近似最大 k 割",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/approx-max-k-cut/",
+    "scenarios_zh": "将节点分到 k 组以最大化跨组边权和；适合对抗性分簇、多样化推荐、网络分割实验。"
+  },
+  {
+    "id": "sllpa",
+    "category": "community",
+    "name_en": "Speaker-Listener Label Propagation (SLLPA)",
+    "name_zh": "说话者-听众标签传播",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/sllpa/",
+    "scenarios_zh": "支持节点属于多个重叠社区；适合社交重叠圈子、兴趣多标签、重叠社群挖掘。"
+  },
+  {
+    "id": "node-similarity",
+    "category": "similarity",
+    "name_en": "Node Similarity",
+    "name_zh": "节点相似度",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/node-similarity/",
+    "scenarios_zh": "基于邻域 Jaccard 等度量找相似节点对；适合协同过滤候选、重复实体检测、潜在链接生成。"
+  },
+  {
+    "id": "filtered-node-similarity",
+    "category": "similarity",
+    "name_en": "Filtered Node Similarity",
+    "name_zh": "过滤节点相似度",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/filtered-node-similarity/",
+    "scenarios_zh": "在源/目标节点集合上限制相似度计算；适合分业务线、分区域的相似推荐以降低计算量。"
+  },
+  {
+    "id": "knn",
+    "category": "similarity",
+    "name_en": "K-Nearest Neighbors",
+    "name_zh": "K 近邻",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/knn/",
+    "scenarios_zh": "基于节点属性向量找 K 近邻；适合向量召回、冷启动相似用户/商品、后续图算法输入。"
+  },
+  {
+    "id": "filtered-knn",
+    "category": "similarity",
+    "name_en": "Filtered K-Nearest Neighbors",
+    "name_zh": "过滤 K 近邻",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/filtered-knn/",
+    "scenarios_zh": "在指定候选集合上做 KNN；适合合规约束下的相似检索、分区内部最近邻。"
+  },
+  {
+    "id": "similarity-functions",
+    "category": "similarity",
+    "name_en": "Similarity functions",
+    "name_zh": "相似度函数",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/similarity-functions/",
+    "scenarios_zh": "对数值向量使用 Cosine、Pearson 等度量；适合属性向量直接相似度计算与特征工程。"
+  },
+  {
+    "id": "delta-single-source",
+    "category": "pathfinding",
+    "name_en": "Delta-Stepping Single-Source Shortest Path",
+    "name_zh": "Delta-Stepping 单源最短路径",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/delta-single-source/",
+    "scenarios_zh": "非负权图上的并行单源最短路；适合大规模路网、物流层级距离计算。"
+  },
+  {
+    "id": "dijkstra-source-target",
+    "category": "pathfinding",
+    "name_en": "Dijkstra Source-Target Shortest Path",
+    "name_zh": "Dijkstra 单对最短路径",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/dijkstra-source-target/",
+    "scenarios_zh": "非负权单源单宿最短路；适合导航点对点、实时路由查询。"
+  },
+  {
+    "id": "dijkstra-single-source",
+    "category": "pathfinding",
+    "name_en": "Dijkstra Single-Source Shortest Path",
+    "name_zh": "Dijkstra 单源最短路径",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/dijkstra-single-source/",
+    "scenarios_zh": "非负权单源到多宿最短路；适合从配送中心到多客户的距离表。"
+  },
+  {
+    "id": "astar",
+    "category": "pathfinding",
+    "name_en": "A* Shortest Path",
+    "name_zh": "A* 最短路径",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/astar/",
+    "scenarios_zh": "利用启发式加速目标导向最短路；适合地图坐标启发、游戏寻路。"
+  },
+  {
+    "id": "yens",
+    "category": "pathfinding",
+    "name_en": "Yen's k shortest paths",
+    "name_zh": "Yen K 短路",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/yens/",
+    "scenarios_zh": "枚举前 K 条简单最短路；适合备用路由、冗余链路规划、多方案决策。"
+  },
+  {
+    "id": "bfs",
+    "category": "pathfinding",
+    "name_en": "Breadth First Search",
+    "name_zh": "广度优先搜索",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/bfs/",
+    "scenarios_zh": "按层扩展的遍历；适合最近邻发现、层次扩散、浅层影响分析。"
+  },
+  {
+    "id": "dfs",
+    "category": "pathfinding",
+    "name_en": "Depth First Search",
+    "name_zh": "深度优先搜索",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/dfs/",
+    "scenarios_zh": "深度优先遍历；适合路径探索、深度优先的业务规则遍历、快速探针。"
+  },
+  {
+    "id": "random-walk",
+    "category": "pathfinding",
+    "name_en": "Random Walk",
+    "name_zh": "随机游走",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/random-walk/",
+    "scenarios_zh": "生成随机路径样本；适合序列推荐、图正则化、Node2Vec 类游走采样前置。"
+  },
+  {
+    "id": "bellman-ford-single-source",
+    "category": "pathfinding",
+    "name_en": "Bellman-Ford Single-Source Shortest Path",
+    "name_zh": "Bellman-Ford 单源最短路径",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/bellman-ford-single-source/",
+    "scenarios_zh": "支持负权边的单源最短路；适合金融净流量、含折扣/惩罚的边权场景（需警惕负环）。"
+  },
+  {
+    "id": "minimum-weight-spanning-tree",
+    "category": "pathfinding",
+    "name_en": "Minimum Weight Spanning Tree",
+    "name_zh": "最小生成树",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/minimum-weight-spanning-tree/",
+    "scenarios_zh": "连接所有节点的最小边权和树；适合网络设计、骨干网低成本连通方案。"
+  },
+  {
+    "id": "directed-steiner-tree",
+    "category": "pathfinding",
+    "name_en": "Minimum Directed Steiner Tree",
+    "name_zh": "最小有向 Steiner 树",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/directed-steiner-tree/",
+    "scenarios_zh": "连接终端集合的有向近似最小代价树；适合多播路由、供应链有向依赖连接优化。"
+  },
+  {
+    "id": "min-cost-max-flow",
+    "category": "pathfinding",
+    "name_en": "Minimum cost maximum flow",
+    "name_zh": "最小费用最大流",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/min-cost-max-flow/",
+    "scenarios_zh": "在容量约束下同时最大化流并最小化费用；适合物流配载、任务指派与成本联合优化。"
+  },
+  {
+    "id": "max-flow",
+    "category": "pathfinding",
+    "name_en": "Maximum flow",
+    "name_zh": "最大流",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/max-flow/",
+    "scenarios_zh": "计算最大可行流；适合管网吞吐量、带宽分配、供需匹配上界评估。"
+  },
+  {
+    "id": "prize-collecting-steiner-tree",
+    "category": "pathfinding",
+    "name_en": "Prize-Collecting Steiner Tree",
+    "name_zh": "有奖 Steiner 树",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/prize-collecting-steiner-tree/",
+    "scenarios_zh": "在连接成本与节点收益间权衡构建子树；适合选择性覆盖高价值客户/地点的网络扩展。"
+  },
+  {
+    "id": "k-minimum-weight-spanning-tree",
+    "category": "pathfinding",
+    "name_en": "Minimum Weight k-Spanning Tree",
+    "name_zh": "最小权重 k 生成树",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/k-minimum-weight-spanning-tree/",
+    "scenarios_zh": "选取 k 个节点形成的近似最小/最大权重生成树；适合局部骨干子网、子区域连接规划。"
+  },
+  {
+    "id": "all-pairs-shortest-path",
+    "category": "pathfinding",
+    "name_en": "All Pairs Shortest Path",
+    "name_zh": "全对最短路径",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/all-pairs-shortest-path/",
+    "scenarios_zh": "计算多源多宿距离矩阵型结果；适合中小规模全局距离特征、OD 矩阵构建。"
+  },
+  {
+    "id": "topological-sort",
+    "category": "dag",
+    "name_en": "Topological Sort",
+    "name_zh": "拓扑排序",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/dag/topological-sort/",
+    "scenarios_zh": "给出依赖 DAG 的合法执行顺序；适合任务调度、构建流水线、数据血缘执行计划。"
+  },
+  {
+    "id": "longest-path-dag",
+    "category": "dag",
+    "name_en": "Longest Path (DAG)",
+    "name_zh": "DAG 最长路径",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/dag/longest-path/",
+    "scenarios_zh": "在 DAG 上求最长加权路径；适合关键路径分析（CPM）、项目工期最长链。"
+  },
+  {
+    "id": "fastrp",
+    "category": "embeddings",
+    "name_en": "Fast Random Projection (FastRP)",
+    "name_zh": "FastRP",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/fastrp/",
+    "scenarios_zh": "快速随机投影嵌入，适合大规模图向量特征、下游 ML 与向量检索的前置表征。"
+  },
+  {
+    "id": "graphsage",
+    "category": "embeddings",
+    "name_en": "GraphSAGE",
+    "name_zh": "GraphSAGE",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/alpha/graph-sage/",
+    "scenarios_zh": "归纳式邻居聚合嵌入，可泛化到新节点；适合动态图、冷启动节点表示与 GNN 管线。"
+  },
+  {
+    "id": "node2vec",
+    "category": "embeddings",
+    "name_en": "Node2Vec",
+    "name_zh": "Node2Vec",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/node2vec/",
+    "scenarios_zh": "基于随机游走的浅层嵌入，刻画同质/结构等价性；适合链路预测、节点分类特征。"
+  },
+  {
+    "id": "hashgnn",
+    "category": "embeddings",
+    "name_en": "HashGNN",
+    "name_zh": "HashGNN",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/machine-learning/node-embeddings/hashgnn/",
+    "scenarios_zh": "无需训练的类 GNN 哈希嵌入，速度快；适合大规模异质图、资源受限下的嵌入特征。"
+  },
+  {
+    "id": "adamic-adar",
+    "category": "link-prediction",
+    "name_en": "Adamic Adar",
+    "name_zh": "Adamic-Adar",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/topological-link-prediction/adamic-adar/",
+    "scenarios_zh": "共同邻居按度惩罚的链接分数；适合社交“可能认识谁”、稀疏共同邻居加权。"
+  },
+  {
+    "id": "common-neighbors",
+    "category": "link-prediction",
+    "name_en": "Common Neighbors",
+    "name_zh": "共同邻居",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/topological-link-prediction/common-neighbors/",
+    "scenarios_zh": "统计两端共同邻居数量；适合简单有效的潜在边排序基线。"
+  },
+  {
+    "id": "preferential-attachment",
+    "category": "link-prediction",
+    "name_en": "Preferential Attachment",
+    "name_zh": "优先连接",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/topological-link-prediction/preferential-attachment/",
+    "scenarios_zh": "以端点度乘积为倾向；适合富者愈富假设下的成长网络边预测。"
+  },
+  {
+    "id": "resource-allocation",
+    "category": "link-prediction",
+    "name_en": "Resource Allocation",
+    "name_zh": "资源分配指数",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/topological-link-prediction/resource-allocation/",
+    "scenarios_zh": "共同邻居度倒数和；适合低度共同邻居更“珍贵”的推荐场景。"
+  },
+  {
+    "id": "same-community",
+    "category": "link-prediction",
+    "name_en": "Same Community",
+    "name_zh": "同社区",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/topological-link-prediction/same-community/",
+    "scenarios_zh": "若两端已在同一社区则加分；适合与社区检测联用的简单结构特征。"
+  },
+  {
+    "id": "total-neighbors",
+    "category": "link-prediction",
+    "name_en": "Total Neighbors",
+    "name_zh": "总邻居",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/topological-link-prediction/total-neighbors/",
+    "scenarios_zh": "并集邻居规模；适合粗粒度潜在连接广度评估。"
+  },
+  {
+    "id": "pregel-api",
+    "category": "pregel",
+    "name_en": "Pregel API",
+    "name_zh": "Pregel API",
+    "official_url": "https://neo4j.com/docs/graph-data-science/current/algorithms/pregel-api/",
+    "scenarios_zh": "用 Java 扩展自定义顶点中心算法并通过过程暴露；适合库内无现成算法时的二次开发（非 Cypher 即写即用）。"
+  }
+]
