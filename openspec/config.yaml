@@ -1,0 +1,19 @@
+schema: spec-driven
+context: |
+  Default implementation language: Python 3.
+  Prefer Python-native project structure, tooling, and examples unless the user explicitly requests another language.
+  Favor common Python workflows such as virtual environments, package-style modules, pytest for tests, and ruff for linting when applicable.
+
+rules:
+  proposal:
+    - State the Python-based implementation approach clearly.
+    - Identify the main Python dependencies, runtime entrypoints, and how the change will be run or invoked.
+    - Call out any reason to use a non-Python component only when it is required by an explicit constraint.
+  design:
+    - Describe the Python module or package layout that will own the change.
+    - Explain configuration, error handling, and any CLI, API, or background task flow in Python terms.
+    - Keep the design focused on repository conventions and avoid introducing extra languages without a clear need.
+  tasks:
+    - Break work into concrete Python-oriented implementation steps, including affected modules, tests, and validation commands.
+    - Include dependency management or environment setup tasks only when they are necessary for the change.
+    - Prefer verification steps that match Python tooling, such as pytest or ruff, when relevant.
